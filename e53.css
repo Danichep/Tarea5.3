@@ -1,0 +1,31 @@
+.tabla-estilo {
+    border-collapse: collapse;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.tabla-estilo th {
+    background-color: #1f2b3a;
+    color: #ffffff;
+    font-weight: bold;
+    text-align: left;
+    padding: 14px 18px;
+    border: 1px solid #324256;
+}
+
+.tabla-estilo td {
+    background-color: #ffffff;
+    color: #111111;
+    text-align: left;
+    padding: 14px 18px;
+    border: 1px solid #e0e0e0;
+}
+
+/* Ajuste opcional para que "Ana Fuentes" haga salto de línea como en la captura */
+.tabla-estilo td:nth-child(3) {
+    max-width: 90px;
+}
+
+
+
